@@ -16,9 +16,9 @@ MySQL ETL pipeline (`stg_*` → `clean_*`), data integrity auditing, Power BI st
 ## Dashboard Views
 Global slicers (`plan_tier`, `industry`, `country`) are synchronized across `Executive Churn` and `Segments & Drivers`; use **Clear all slicers** to reset both pages.
 
-- **Executive Churn:** `power_bi/01_executive_churn.png`
-- **Segments & Drivers:** `power_bi/02_segments_drivers.png`
-- **QA Sanity:** `power_bi/03_qa_sanidad.png`
+- **Executive Churn:** ![Executive Churn](power_bi/01_executive_churn.png)
+- **Segments & Drivers:** ![Segments & Drivers](power_bi/02_segments_drivers.png)
+- **QA Sanity:** ![QA Sanity](power_bi/03_qa_sanidad.png)
 
 ## Architecture & Engineering Decisions
 - **Clean layer & reconciliation:** Standardized dates, booleans, and nulls; reconciled row counts and foreign keys across `stg_*` and `clean_*`.
